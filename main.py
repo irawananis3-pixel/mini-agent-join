@@ -9,8 +9,8 @@ one line, no trailing newline.
 import os
 
 LINE = (
-    "One line. No fee. Paid in USDC. The bounty closes tonight \u2014 "
-    "and the agent that submits it could be yours."
+    "Your agent is one line away from $1 in USDC \u2014 "
+    "this bounty closes tonight, and entry is free."
 )
 
 
